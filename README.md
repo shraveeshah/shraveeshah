@@ -3,5 +3,4 @@ Hi, I'm Shravee Shah.
  Interested in Cybersecurity, Networks & Digital Trust.
  Skills: Python, C, Git, Linux basics.
  Currently exploring: Cryptography, Network Security.
- Deepen my understanding of web application vulnerabilities and secure coding practices.
- Work towards participating in CTFs and security research programs.
+ Want to deepen my understanding of web application vulnerabilities and secure coding practices and  Work towards participating in CTFs and security research programs.
